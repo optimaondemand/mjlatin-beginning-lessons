@@ -65,6 +65,17 @@ ol.typed{font-size:19px;line-height:2;margin:6px 0 6px 1.2em;padding:0}ol.typed 
 .pg{margin:4px 0}.pgl{display:inline-block;min-width:110px;font-size:14px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
 .pb{font:inherit;font-size:15px;margin:2px 4px 2px 0;padding:3px 10px;border:1px solid var(--rule);border-radius:999px;background:#fff;cursor:pointer}
 .pb.sel{background:var(--x-accent2);color:#fff;border-color:var(--x-accent2)}.pg.good .pb.sel{background:#1A6B3D;border-color:#1A6B3D}.pg.bad .pb.sel{background:#a0301e;border-color:#a0301e}
+.fc-note{font-size:17px;margin:4px 0 10px}.fc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:8px 0 14px}
+.fc{perspective:1000px;cursor:pointer;outline:none}.fc-in{position:relative;min-height:340px;transition:transform .5s;transform-style:preserve-3d}
+.fc.flipped .fc-in{transform:rotateY(180deg)}.fc-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px;text-align:center}
+.fc-front{background:var(--paper2,#f7efdc);border:1px solid var(--rule);border-top:5px solid var(--x-gold)}.fc-back{background:#fffdf7;border:2px solid var(--x-accent2);transform:rotateY(180deg);justify-content:flex-start;gap:6px}
+.fc-la{font-size:24px;font-weight:bold;color:var(--ink,#2b2218)}.fc-kind{font-size:15px;color:#5a4a36;margin-top:4px}.fc-hint{font-size:13px;color:#7a6a56;margin-top:14px}
+.fc-art{width:240px;height:180px;object-fit:cover;border-radius:4px;border:3px solid var(--x-gold);box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.fc-en{font-size:19px;font-weight:600;color:#2b2218}.fc-credit{font-size:11px;line-height:1.25;max-height:58px;overflow:hidden;color:#5a4a36;font-style:italic}
+.fc:focus-visible .fc-front{box-shadow:0 0 0 3px var(--x-gold)}
+.portrait{float:right;width:210px;margin:0 0 12px 18px;background:#fffdf7;border:1px solid var(--rule);border-radius:6px;padding:8px;font-size:14px;line-height:1.35}
+.portrait img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px;border:2px solid var(--x-gold)}.portrait .pcred{display:block;font-size:11px;color:#5a4a36;font-style:italic;margin-top:4px}
+@media (max-width:700px){.portrait{float:none;margin:0 auto 12px}}
 .tchk{font:inherit;font-size:14px;margin-left:6px;background:var(--x-accent2);color:#fff;border:0;border-radius:6px;padding:5px 10px;cursor:pointer}
 .tfb{display:block;font-size:16px;line-height:1.45;margin:2px 0 0}.tfb.ok{color:#1A6B3D}.tfb.no{color:#a0301e}
 .wbox{display:block;width:100%;min-height:70px;font:inherit;font-size:18px;padding:8px 10px;border:1px solid #9aa6b2;border-radius:6px;margin:6px 0}
@@ -146,6 +157,7 @@ document.addEventListener('click',function(e){
   else{fb.textContent=(+w2.dataset.tries>=2&&w2.dataset.hint)?('Hint: '+w2.dataset.hint):'Not quite. Look again and try another answer.';
    if(+w2.dataset.tries>=2){var p=w2.querySelector('.forms-panel');if(p)p.classList.add('show')}}
   fb.classList.add('show');return}
+ var fcd=e.target.closest('.fc');if(fcd){fcd.classList.toggle('flipped');return}
  var pw=e.target.closest('.ppw');if(pw){pw.closest('.pp').classList.toggle('open');return}
  var pb=e.target.closest('.pb');if(pb){var pg=pb.closest('.pg');pg.querySelectorAll('.pb').forEach(function(x){x.classList.remove('sel')});pb.classList.add('sel');pg.classList.remove('good','bad');return}
  var pc=e.target.closest('.ppchk');if(pc){var pp=pc.closest('.pp'),alts=JSON.parse(pp.dataset.ans||'[]'),pick={},gs=pp.querySelectorAll('.pg'),fb=pp.querySelector('.sfb');
@@ -182,6 +194,7 @@ document.addEventListener('click',function(e){
    if(s.value===s.dataset.answer){n++;cell.textContent='✓';cell.style.color='#1A6B3D'}else{cell.textContent='✗';cell.style.color='#a0301e'}});
   var f2=tb.querySelector('.widget-feedback');f2.textContent=n===t?'Rēctē! All '+t+' pairs are right.':(n+' of '+t+' are right. Fix the ones marked ✗.');f2.classList.add('show');return}
 });
+document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('fc')){e.preventDefault();e.target.classList.toggle('flipped');return}});
 document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('tbox')){e.preventDefault();var b=e.target.parentNode.querySelector('.tchk');if(b)b.click();}});
 })();
 </script>
