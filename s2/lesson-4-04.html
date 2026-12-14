@@ -127,7 +127,7 @@ footer{font-size:12.5px;color:var(--muted);padding:14px 40px 70px;border-top:1px
 <div class="hero"><img class="paint" src="img/card-7.jpg" alt="A work of art from the time of the Roman kings"></div>
 <div class="titlecard"><div class="kick">Module 4 · Lesson 4.04 of 4.08</div><h1>Esse in the Imperfect, eram, eras, erat… (continued)</h1><div class="sub">How does Latin describe what was happening, as opposed to what happened?</div></div>
 <div class="info"><div><span class="l">Lesson</span><span class="v">4 of 8</span></div><div><span class="l">Time</span><span class="v">about 50 minutes</span></div><div><span class="l">Module</span><span class="v">The Imperfect Tense</span></div></div>
-<main>
+<main data-readaloud-root data-ra-lang="en">
 <section class="card wash"><span class="kick">Today</span><h2>What you will do</h2><p class="focus">Finish the lesson: the rest of the reading, the English words that come from Latin, and the practice.</p></section>
 <section class="card "><span class="kick">Grammatica et cultura</span><h2><span class="num">I</span>Parsing Imperfect Forms: A Systematic Approach</h2><p>When you encounter any Latin verb form, parse it in this order: 1. Does it contain -ba-? If yes, it is imperfect (for all conjugations except esse). 2. If it is <i>eram, eras, erat, eramus, eratis</i>, or <i>erant</i>, it is the esse imperfect. 3. Strip the personal ending (-m, -s, -t, -mus, -tis, -nt). What remains? 4. If -bā- is present, strip that too. What remains is the present stem. 5. Identify the verb from the stem. State: person + number + tense + translation.</p>
 <p>This protocol works for every form you will encounter in this module. With practice it becomes automatic, you will not need to run through the checklist consciously. But for now, working through it step by step trains your analytic eye.</p></section>
@@ -195,4 +195,5 @@ document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' '
 document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('tbox')){e.preventDefault();var b=e.target.parentNode.querySelector('.tchk');if(b)b.click();}});
 })();
 </script>
+<script defer src="../shared/read-aloud/read-aloud.js"></script>
 </body></html>

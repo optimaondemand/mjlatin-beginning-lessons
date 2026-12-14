@@ -127,7 +127,7 @@ footer{font-size:12.5px;color:var(--muted);padding:14px 40px 70px;border-top:1px
 <div class="hero"><img class="paint" src="img/card-5.jpg" alt="A work of art from the time of the Roman kings"></div>
 <div class="titlecard"><div class="kick">Module 5 · Lesson 5.08 of 5.08</div><h1>Esse in Three Tenses, Full Sentence Parsing (continued)</h1><div class="sub">How does tense tell you where an action sits in time, and can you shift smoothly between all three?</div></div>
 <div class="info"><div><span class="l">Lesson</span><span class="v">8 of 8</span></div><div><span class="l">Time</span><span class="v">about 50 minutes</span></div><div><span class="l">Module</span><span class="v">The Future and All Three Tenses</span></div></div>
-<main>
+<main data-readaloud-root data-ra-lang="en">
 <section class="card wash"><span class="kick">Today</span><h2>What you will do</h2><p class="focus">Finish the lesson: the rest of the reading, the English words that come from Latin, and the practice.</p></section>
 <section class="card "><span class="kick">Grammatica et cultura</span><h2><span class="num">I</span>Esse in Roman Narrative</h2><p>The verb <i>esse</i> appears constantly in Roman historical prose because it is the verb of description and identification. Writers use it to establish the state of things before reporting an action. Consider: <i>Oppidum magnum erat. Via angusta erat. Romani fortes erant.</i>, The town was large. The road was narrow. The Romans were brave. Three imperfect forms of <i>esse</i> in a row, painting the scene before the action begins. This is a standard narrative technique. The imperfect of <i>esse</i> is the tense of the backdrop.</p>
 <p>Then the action begins: <i>Romani nunc pugnant. Galli fugiunt.</i>, The Romans are fighting now. The Gauls are fleeing. The shift from <i>erat/erant</i> (imperfect <i>esse</i>) to active present-tense verbs signals the shift from backdrop to foreground. A reader of Latin feels this shift viscerally. You are learning to feel it too.</p>
@@ -208,4 +208,5 @@ document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' '
 document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('tbox')){e.preventDefault();var b=e.target.parentNode.querySelector('.tchk');if(b)b.click();}});
 })();
 </script>
+<script defer src="../shared/read-aloud/read-aloud.js"></script>
 </body></html>

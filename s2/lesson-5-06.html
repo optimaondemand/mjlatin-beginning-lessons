@@ -127,7 +127,7 @@ footer{font-size:12.5px;color:var(--muted);padding:14px 40px 70px;border-top:1px
 <div class="hero"><img class="paint" src="img/card-3.jpg" alt="A work of art from the time of the Roman kings"></div>
 <div class="titlecard"><div class="kick">Module 5 · Lesson 5.06 of 5.08</div><h1>Reading Tense, Locating Action in Time (continued)</h1><div class="sub">How does tense tell you where an action sits in time, and can you shift smoothly between all three?</div></div>
 <div class="info"><div><span class="l">Lesson</span><span class="v">6 of 8</span></div><div><span class="l">Time</span><span class="v">about 50 minutes</span></div><div><span class="l">Module</span><span class="v">The Future and All Three Tenses</span></div></div>
-<main>
+<main data-readaloud-root data-ra-lang="en">
 <section class="card wash"><span class="kick">Today</span><h2>What you will do</h2><p class="focus">Finish the lesson: the rest of the reading, the English words that come from Latin, and the practice.</p></section>
 <section class="card "><span class="kick">Grammatica et cultura</span><h2><span class="num">I</span>The Tense Markers as a System</h2><p>Latin signals tense by inserting a marker between the verb stem and the personal ending. For 1st conjugation verbs built on the stem <i>amā-</i>, the system works as follows:</p>
 <ul><li><b>Present:</b> No tense marker. The personal endings attach directly to the stem: <i>amā + ō</i>, <i>amā + s</i>, <i>amā + t</i>, etc. The long <i>ā</i> of the stem shortens or contracts at certain persons (notably 1sg <i>amō</i>, 3sg <i>amat</i>).</li><li><b>Imperfect:</b> Insert <i>-bā-</i> between stem and ending: <i>amā + bā + m</i>, <i>amā + bā + s</i>, <i>amā + bā + t</i>. The <i>-bā-</i> marker is extremely stable and appears in every person and number without change. If you see <i>-bā-</i> in a verb, it is almost certainly imperfect.</li><li><b>Future:</b> Insert <i>-bi-</i> (or <i>-bō-</i> at 1sg, <i>-bu-</i> at 3pl) between stem and ending: <i>amā + bō</i>, <i>amā + bi + s</i>, <i>amā + bi + t</i>, <i>amā + bi + mus</i>, <i>amā + bi + tis</i>, <i>amā + bu + nt</i>. The vowel shift from <i>-bi-</i> to <i>-bu-</i> at 3pl is the one irregularity to memorize.</li></ul>
@@ -207,4 +207,5 @@ document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' '
 document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('tbox')){e.preventDefault();var b=e.target.parentNode.querySelector('.tchk');if(b)b.click();}});
 })();
 </script>
+<script defer src="../shared/read-aloud/read-aloud.js"></script>
 </body></html>

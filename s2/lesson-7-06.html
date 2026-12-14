@@ -127,7 +127,7 @@ footer{font-size:12.5px;color:var(--muted);padding:14px 40px 70px;border-top:1px
 <div class="hero"><img class="paint" src="img/card-5.jpg" alt="A work of art from the time of the Roman kings"></div>
 <div class="titlecard"><div class="kick">Module 7 · Lesson 7.06 of 7.08</div><h1>The Architecture of a Language (continued)</h1><div class="sub">What does the complete two-semester Latin system you have built look like?</div></div>
 <div class="info"><div><span class="l">Lesson</span><span class="v">6 of 8</span></div><div><span class="l">Time</span><span class="v">about 50 minutes</span></div><div><span class="l">Module</span><span class="v">Reading Adapted Latin</span></div></div>
-<main>
+<main data-readaloud-root data-ra-lang="en">
 <section class="card wash"><span class="kick">Today</span><h2>What you will do</h2><p class="focus">Finish the lesson: the rest of the reading, the English words that come from Latin, and the practice.</p></section>
 <section class="card "><span class="kick">Grammatica et cultura</span><h2><span class="num">I</span>Roman Governance as a Grammar for Society</h2><p>It is worth pausing, at this cumulative moment, to notice an analogy between Latin grammar and Roman civic organization. Rome governed an empire that stretched from Britain to Mesopotamia not by placing Roman administrators everywhere, but by creating a system of laws and structures that could function across different peoples, languages, and customs. Latin grammar worked similarly: the same ending system could express any relationship among any words, regardless of the specific topic. The case system was, in a real sense, the grammar of Roman civilization, a shared framework for meaning-making that the whole empire could use.</p>
 <p>Cicero, in his treatise <i>De Oratore</i> ("On the Orator"), argued that the perfect orator must master Latin grammar at the deepest level, not to speak correctly (a minimal standard) but to deploy the language's full expressive range with precision and force. Knowing your paradigms is not pedantry; it is the foundational literacy that made Roman public life possible.</p></section>
@@ -195,4 +195,5 @@ document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' '
 document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('tbox')){e.preventDefault();var b=e.target.parentNode.querySelector('.tchk');if(b)b.click();}});
 })();
 </script>
+<script defer src="../shared/read-aloud/read-aloud.js"></script>
 </body></html>

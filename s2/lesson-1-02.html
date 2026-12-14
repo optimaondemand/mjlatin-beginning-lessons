@@ -127,7 +127,7 @@ footer{font-size:12.5px;color:var(--muted);padding:14px 40px 70px;border-top:1px
 <div class="hero"><img class="paint" src="img/card-2.jpg" alt="A work of art from the time of the Roman kings"></div>
 <div class="titlecard"><div class="kick">Module 1 · Lesson 1.02 of 1.08</div><h1>Everything You Already Know (continued)</h1><div class="sub">What do you still carry from last semester, and what new questions will Latin answer this semester?</div></div>
 <div class="info"><div><span class="l">Lesson</span><span class="v">2 of 8</span></div><div><span class="l">Time</span><span class="v">about 50 minutes</span></div><div><span class="l">Module</span><span class="v">The Bridge and the Genitive Case</span></div></div>
-<main>
+<main data-readaloud-root data-ra-lang="en">
 <section class="card wash"><span class="kick">Today</span><h2>What you will do</h2><p class="focus">Finish the lesson: the rest of the reading, the English words that come from Latin, and the practice.</p></section>
 <section class="card "><span class="kick">Grammatica et cultura</span><h2><span class="num">I</span>The Predicate Nominative: A Construction Worth Mastering</h2><p>Last semester you learned the predicate nominative, the construction in which a noun following esse appears in the nominative case, matching the subject. Puella est regina: "The girl is a queen." Both puella and regina are nominative because they refer to the same person. This construction is specifically a property of esse and a small number of similar verbs; it does not occur with ordinary transitive verbs.</p>
 <p>Roman authors used this construction constantly in political and philosophical writing. When Cicero wrote in one of his speeches that a consul was "custos rei publicae", guardian of the republic, he placed custos in the nominative as a predicate, making a bold political claim about the office. The grammatical form was not neutral; it made an argument. Understanding the predicate nominative is not merely a grammar exercise. It is the beginning of understanding how Latin speakers used grammatical structure to construct meaning and make claims. Every time you parse a predicate nominative correctly, you are reading Latin the way it was intended to be read.</p></section>
@@ -200,4 +200,5 @@ document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' '
 document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('tbox')){e.preventDefault();var b=e.target.parentNode.querySelector('.tchk');if(b)b.click();}});
 })();
 </script>
+<script defer src="../shared/read-aloud/read-aloud.js"></script>
 </body></html>

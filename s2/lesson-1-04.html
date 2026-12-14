@@ -127,7 +127,7 @@ footer{font-size:12.5px;color:var(--muted);padding:14px 40px 70px;border-top:1px
 <div class="hero"><img class="paint" src="img/card-4.jpg" alt="A work of art from the time of the Roman kings"></div>
 <div class="titlecard"><div class="kick">Module 1 · Lesson 1.04 of 1.08</div><h1>The Map of Semester 2 (continued)</h1><div class="sub">What do you still carry from last semester, and what new questions will Latin answer this semester?</div></div>
 <div class="info"><div><span class="l">Lesson</span><span class="v">4 of 8</span></div><div><span class="l">Time</span><span class="v">about 50 minutes</span></div><div><span class="l">Module</span><span class="v">The Bridge and the Genitive Case</span></div></div>
-<main>
+<main data-readaloud-root data-ra-lang="en">
 <section class="card wash"><span class="kick">Today</span><h2>What you will do</h2><p class="focus">Finish the lesson: the rest of the reading, the English words that come from Latin, and the practice.</p></section>
 <section class="card "><span class="kick">Grammatica et cultura</span><h2><span class="num">I</span>The Second Conjugation and Adjective Agreement</h2><p>Two final items complete the map. The 2nd conjugation follows the same personal endings as the 1st conjugation but has a different stem vowel (e- rather than a-). You will study it in Module 6. It brings with it a large number of common Latin verbs, including videre (to see) and habere (to have), both of which appear throughout classical Latin prose and which have contributed enormous numbers of English derivatives.</p>
 <p>Adjective agreement, the topic of Module 6, is the rule that Latin adjectives must match the nouns they modify in case, number, and grammatical gender. "The good girl" requires an adjective ending that matches puella: bona puella (nominative), bonam puellam (accusative). This rule applies to all the case endings you are learning throughout the semester. In Module 6 it becomes a full systematic study; for now, know its name and its basic principle.</p></section>
@@ -197,4 +197,5 @@ document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' '
 document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('tbox')){e.preventDefault();var b=e.target.parentNode.querySelector('.tchk');if(b)b.click();}});
 })();
 </script>
+<script defer src="../shared/read-aloud/read-aloud.js"></script>
 </body></html>

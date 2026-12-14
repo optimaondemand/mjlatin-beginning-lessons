@@ -127,7 +127,7 @@ footer{font-size:12.5px;color:var(--muted);padding:14px 40px 70px;border-top:1px
 <div class="hero"><img class="paint" src="img/card-1.jpg" alt="A work of art from the time of the Roman kings"></div>
 <div class="titlecard"><div class="kick">Module 8 · Start here</div><h1>Fīnis</h1><div class="sub">Semester Review and Final</div></div>
 <div class="info"><div><span class="l">Lessons</span><span class="v">8, Monday to Thursday</span></div><div><span class="l">Each lesson</span><span class="v">about 50 minutes</span></div><div><span class="l">Assessments</span><span class="v">4</span></div></div>
-<main>
+<main data-readaloud-root data-ra-lang="en">
 <section class="card "><span class="kick">Lectiōnēs</span><h2><span class="num">I</span>The lessons</h2><ol style="font-size:19px"><li><a href="lesson-8-01.html">Lesson 8.01: The Noun System: All Five Cases in Review</a></li><li><a href="lesson-8-02.html">Lesson 8.02: The Noun System: All Five Cases in Review (continued)</a></li><li><a href="lesson-8-03.html">Lesson 8.03: The Verb System and Full Sentence Integration</a></li><li><a href="lesson-8-04.html">Lesson 8.04: The Verb System and Full Sentence Integration (continued)</a></li><li><a href="lesson-8-05.html">Lesson 8.05: The Five Cases, the Three Tenses, and the Kings of Rome</a></li><li><a href="lesson-8-06.html">Lesson 8.06: The Five Cases, the Three Tenses, and the Kings of Rome (continued)</a></li><li><a href="lesson-8-07.html">Lesson 8.07: Getting Ready for the Final Exam</a></li><li><a href="lesson-8-08.html">Lesson 8.08: Getting Ready for the Final Exam (continued)</a></li></ol><p><a href="vocabulary-m8.html">📖 Vocabulary for this module</a> · <a href="dictionary.html">🔎 Dictionary of every word so far</a></p></section>
 <section class="card wash"><span class="kick">Probātiōnēs</span><h2><span class="num">II</span>Your five assessments</h2><ul style="font-size:19px"><li><b>Module 8: Vocabulary Check (Lesson 8.06)</b> · 17 points</li><li><b>Module 8: Translation (Lesson 8.07)</b> · 10 points</li><li><b>Module 8: Grammar Quiz (Lesson 8.08)</b> · 30 points</li><li><b>Module 8: Scrībe · Written Task (Lesson 8.08)</b> · 20 points</li><li><b>Semester 2 Final Exam (after Lesson 8.08)</b> · 50 points</li></ul><p>They are in Canvas, right after the lesson named in each title. You should complete them by the end of the module.</p></section>
 </main>
@@ -188,4 +188,5 @@ document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' '
 document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('tbox')){e.preventDefault();var b=e.target.parentNode.querySelector('.tchk');if(b)b.click();}});
 })();
 </script>
+<script defer src="../shared/read-aloud/read-aloud.js"></script>
 </body></html>

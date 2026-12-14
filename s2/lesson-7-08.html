@@ -127,7 +127,7 @@ footer{font-size:12.5px;color:var(--muted);padding:14px 40px 70px;border-top:1px
 <div class="hero"><img class="paint" src="img/card-7.jpg" alt="A work of art from the time of the Roman kings"></div>
 <div class="titlecard"><div class="kick">Module 7 · Lesson 7.08 of 7.08</div><h1>The Verb System and the Living Sentence (continued)</h1><div class="sub">What does the complete two-semester Latin system you have built look like?</div></div>
 <div class="info"><div><span class="l">Lesson</span><span class="v">8 of 8</span></div><div><span class="l">Time</span><span class="v">about 50 minutes</span></div><div><span class="l">Module</span><span class="v">Reading Adapted Latin</span></div></div>
-<main>
+<main data-readaloud-root data-ra-lang="en">
 <section class="card wash"><span class="kick">Today</span><h2>What you will do</h2><p class="focus">Finish the lesson: the rest of the reading, the English words that come from Latin, and the practice.</p></section>
 <section class="card "><span class="kick">Grammatica et cultura</span><h2><span class="num">I</span>Adjective Agreement: Latin's Grammatical Commitment to Description</h2><p>Latin adjectives agree with their nouns in case, number, and gender. This rule is not arbitrary, it is a consequence of the inflectional system. Because Latin nouns carry their grammatical function in their ending, and because a noun can appear far from its adjective in a sentence (Latin word order is flexible), the adjective must repeat the grammatical information in its own ending so that a reader knows which noun it modifies.</p>
 <p>Consider: <i>Nautae Romani bonōs agricolās amant.</i> "Roman sailors love good farmers." The adjective <i>Romani</i> is nominative plural masculine, agreeing with <i>nautae</i> (subject). The adjective <i>bonōs</i> is accusative plural masculine, agreeing with <i>agricolās</i> (direct object). Both adjectives use second-declension masculine forms, even though <i>nauta</i> and <i>agricola</i> are first-declension nouns, because adjective declension follows the adjective's own paradigm, not the noun's declension class. This is a point students regularly find surprising: <b>adjective agreement means matching case, number, and gender; it does not mean using the same set of endings as the noun.</b></p>
@@ -203,4 +203,5 @@ document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' '
 document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('tbox')){e.preventDefault();var b=e.target.parentNode.querySelector('.tchk');if(b)b.click();}});
 })();
 </script>
+<script defer src="../shared/read-aloud/read-aloud.js"></script>
 </body></html>

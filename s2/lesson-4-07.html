@@ -127,7 +127,7 @@ footer{font-size:12.5px;color:var(--muted);padding:14px 40px 70px;border-top:1px
 <div class="hero"><img class="paint" src="img/card-3.jpg" alt="A work of art from the time of the Roman kings"></div>
 <div class="titlecard"><div class="kick">Module 4 · Lesson 4.07 of 4.08</div><h1>Parsing in Practice, Mixed-Tense Narratives and Esse Imperfect</h1><div class="sub">Can you identify present vs. imperfect by sight, and understand what the tense difference means for the story?</div></div>
 <div class="info"><div><span class="l">Lesson</span><span class="v">7 of 8</span></div><div><span class="l">Time</span><span class="v">about 50 minutes</span></div><div><span class="l">Module</span><span class="v">The Imperfect Tense</span></div></div>
-<main>
+<main data-readaloud-root data-ra-lang="en">
 <section class="card wash"><span class="kick">Today</span><h2>What you will do</h2><p class="focus">Parsing mixed present/imperfect sentences including the imperfect of esse, and reading an adapted passage from Caesar's Bellum Gallicum as a coherent historical narrative.</p></section>
 <section class="card "><span class="kick">Memoria</span><h2><span class="num">I</span>Memory work</h2><div class="lnote"><div class="face fig"><img src="img/luca/luca-hola.png" alt="Luca"></div><div><span class="who">Luca explains</span><h3>Learn these tables</h3><p>Your memory target for this lesson is the imperfect of <b>esse</b> (to be) alongside the present of esse, so you can identify and parse both instantly.</p><div class="tcap">esse, Present Tense</div><div style="overflow-x:auto"><table class="para"><tr><th>Person</th><th>Singular</th><th>Plural</th></tr><tr><td>1st</td><td>sum</td><td>sumus</td></tr><tr><td>2nd</td><td>es</td><td>estis</td></tr><tr><td>3rd</td><td>est</td><td>sunt</td></tr></table></div><div class="tcap">esse, Imperfect Tense</div><div style="overflow-x:auto"><table class="para"><tr><th>Person</th><th>Singular</th><th>Plural</th></tr><tr><td>1st</td><td>eram</td><td>erāmus</td></tr><tr><td>2nd</td><td>erās</td><td>erātis</td></tr><tr><td>3rd</td><td>erat</td><td>erant</td></tr></table></div></div></div>
 <p>Note that the imperfect of esse does <i>not</i> use the -ba- marker. The stem shifts to er- and the personal endings attach directly: er-am, er-ās, er-at. This is a pattern you must memorize separately. Write out both paradigms until both are automatic. These forms will appear constantly in Latin narrative, esse in the imperfect is among the most frequent verb forms in all of Latin literature.</p></section>
@@ -200,4 +200,5 @@ document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' '
 document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('tbox')){e.preventDefault();var b=e.target.parentNode.querySelector('.tchk');if(b)b.click();}});
 })();
 </script>
+<script defer src="../shared/read-aloud/read-aloud.js"></script>
 </body></html>
