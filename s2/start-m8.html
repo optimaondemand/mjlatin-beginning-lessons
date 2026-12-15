@@ -82,6 +82,9 @@ ol.typed{font-size:19px;line-height:2;margin:6px 0 6px 1.2em;padding:0}ol.typed 
 .wbox{display:block;width:100%;min-height:70px;font:inherit;font-size:18px;padding:8px 10px;border:1px solid #9aa6b2;border-radius:6px;margin:6px 0}
 .reveal-btn{background:var(--x-band);color:#fff;border:0;border-radius:6px;padding:8px 14px;font-size:15px;cursor:pointer;font-family:inherit;margin-top:6px}
 .reveal-body{display:none;margin-top:10px;background:#fff;border-left:4px solid var(--green);padding:10px 14px;border-radius:4px;font-size:17px}.reveal-body.show{display:block}
+blockquote.reading{margin:12px 0;padding:14px 20px;background:#fffdf7;border:1px solid var(--rule);border-left:6px solid var(--x-gold);border-radius:6px;font-size:20px;line-height:1.75}
+.sbs .story table.para{font-size:16px!important}.sbs .story table.para th,.sbs .story table.para td{padding:5px 7px!important;letter-spacing:0}.sbs .story table.para th{font-size:12px}
+.sbs .story blockquote.reading{padding:8px 12px;font-size:18px;line-height:1.6}.blank{display:inline-block;min-width:80px;border-bottom:2px solid #5a4a36}
 /* matching */
 table.match{border-collapse:collapse;width:100%;font-size:18px;background:#fff}
 table.match td{padding:8px 10px;border-bottom:1px solid #eadfc4;vertical-align:middle}
@@ -126,10 +129,11 @@ footer{font-size:12.5px;color:var(--muted);padding:14px 40px 70px;border-top:1px
 <div class="band"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt=""><span><b>Optima Academy Online</b><small>An Education Experience Company</small></span><span class="where">Latin Beginning · Semester 2<br>Module 8: Fīnis</span></div>
 <div class="hero"><img class="paint" src="img/card-1.jpg" alt="A work of art from the time of the Roman kings"></div>
 <div class="titlecard"><div class="kick">Module 8 · Start here</div><h1>Fīnis</h1><div class="sub">Semester Review and Final</div></div>
-<div class="info"><div><span class="l">Lessons</span><span class="v">8, Monday to Thursday</span></div><div><span class="l">Each lesson</span><span class="v">about 50 minutes</span></div><div><span class="l">Assessments</span><span class="v">4</span></div></div>
+<div class="info"><div><span class="l">Lessons</span><span class="v">8, Monday to Thursday</span></div><div><span class="l">Each lesson</span><span class="v">about 50 minutes</span></div><div><span class="l">Assessments</span><span class="v">5</span></div></div>
 <main data-readaloud-root data-ra-lang="en">
 <section class="card "><span class="kick">Lectiōnēs</span><h2><span class="num">I</span>The lessons</h2><ol style="font-size:19px"><li><a href="lesson-8-01.html">Lesson 8.01: The Noun System: All Five Cases in Review</a></li><li><a href="lesson-8-02.html">Lesson 8.02: The Noun System: All Five Cases in Review (continued)</a></li><li><a href="lesson-8-03.html">Lesson 8.03: The Verb System and Full Sentence Integration</a></li><li><a href="lesson-8-04.html">Lesson 8.04: The Verb System and Full Sentence Integration (continued)</a></li><li><a href="lesson-8-05.html">Lesson 8.05: The Five Cases, the Three Tenses, and the Kings of Rome</a></li><li><a href="lesson-8-06.html">Lesson 8.06: The Five Cases, the Three Tenses, and the Kings of Rome (continued)</a></li><li><a href="lesson-8-07.html">Lesson 8.07: Getting Ready for the Final Exam</a></li><li><a href="lesson-8-08.html">Lesson 8.08: Getting Ready for the Final Exam (continued)</a></li></ol><p><a href="vocabulary-m8.html">📖 Vocabulary for this module</a> · <a href="dictionary.html">🔎 Dictionary of every word so far</a></p></section>
 <section class="card wash"><span class="kick">Probātiōnēs</span><h2><span class="num">II</span>Your five assessments</h2><ul style="font-size:19px"><li><b>Module 8: Vocabulary Check (Lesson 8.06)</b> · 17 points</li><li><b>Module 8: Translation (Lesson 8.07)</b> · 10 points</li><li><b>Module 8: Grammar Quiz (Lesson 8.08)</b> · 30 points</li><li><b>Module 8: Scrībe · Written Task (Lesson 8.08)</b> · 20 points</li><li><b>Semester 2 Final Exam (after Lesson 8.08)</b> · 50 points</li></ul><p>They are in Canvas, right after the lesson named in each title. You should complete them by the end of the module.</p></section>
+<section class="card "><span class="kick">Exercitātiō</span><h2><span class="num">III</span>Practice workshop</h2><p style="font-size:18px">Study the tables, fill them in from memory, and try a quick ten. Only the words and forms you have learned so far appear. This is practice: it is not graded.</p><p><a id="studio" class="tchk" style="display:inline-block;font-size:18px;padding:10px 18px;text-decoration:none" target="_blank" rel="noopener" href="https://optimaondemand.github.io/wl-widgets/latin-studio.html?course=beginning&amp;m=s2m8">Open the practice workshop</a></p><script>if(location.hostname==="127.0.0.1"){var s=document.getElementById("studio");s.href=s.href.replace("https://optimaondemand.github.io/wl-widgets/","http://127.0.0.1:8798/")}</script></section>
 </main>
 <footer></footer>
 </div>
@@ -165,8 +169,9 @@ document.addEventListener('click',function(e){
   var raw=sw.querySelector('.sbox').value;
   var miss=need.filter(function(g){
     if(g.sent){return (raw.split(/[.!?]+/).filter(function(x){return x.trim().split(/\s+/).length>=3}).length)<g.sent}
+    if(g.ord){var at=function(xs){var b=1e9;xs.forEach(function(x){var i=sv.indexOf(' '+nrm2(x)+' ');if(i>=0&&i<b)b=i});return b};var p=g.ord.map(at);for(var q=1;q<p.length;q++){if(p[q-1]>p[q]&&p[q-1]<1e9&&p[q]<1e9)return true}return false}
     var hits=(g.a||[]).filter(function(x){if(x.charAt(0)==='^'){var t=nrm2(x.slice(1));return (sv.trim()+' ').indexOf(t+' ')===0}return sv.indexOf(' '+nrm2(x)+' ')>=0}).length;
-    return g.min?hits<g.min:hits===0}).map(function(g){return g.l});
+    return g.min?hits<g.min:hits===0}).map(function(g){return g.l}).filter(function(x,i,z){return z.indexOf(x)===i});
   var mdl=sw.querySelector('.smodel');
   if(!miss.length){sf.className='sfb ok';sf.textContent=mdl?'Rēctē! Correct. Compare your answer with the model below.':'Rēctē! Well done.';if(mdl)mdl.classList.add('show')}
   else{sf.className='sfb no';sf.textContent='Not yet. Check: '+miss.join(', ')+'.'+(+sw.dataset.tries>=2?' The model answer is below; compare it with yours.':' Try again.');

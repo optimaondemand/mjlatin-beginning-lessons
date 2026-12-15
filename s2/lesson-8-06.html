@@ -82,6 +82,9 @@ ol.typed{font-size:19px;line-height:2;margin:6px 0 6px 1.2em;padding:0}ol.typed 
 .wbox{display:block;width:100%;min-height:70px;font:inherit;font-size:18px;padding:8px 10px;border:1px solid #9aa6b2;border-radius:6px;margin:6px 0}
 .reveal-btn{background:var(--x-band);color:#fff;border:0;border-radius:6px;padding:8px 14px;font-size:15px;cursor:pointer;font-family:inherit;margin-top:6px}
 .reveal-body{display:none;margin-top:10px;background:#fff;border-left:4px solid var(--green);padding:10px 14px;border-radius:4px;font-size:17px}.reveal-body.show{display:block}
+blockquote.reading{margin:12px 0;padding:14px 20px;background:#fffdf7;border:1px solid var(--rule);border-left:6px solid var(--x-gold);border-radius:6px;font-size:20px;line-height:1.75}
+.sbs .story table.para{font-size:16px!important}.sbs .story table.para th,.sbs .story table.para td{padding:5px 7px!important;letter-spacing:0}.sbs .story table.para th{font-size:12px}
+.sbs .story blockquote.reading{padding:8px 12px;font-size:18px;line-height:1.6}.blank{display:inline-block;min-width:80px;border-bottom:2px solid #5a4a36}
 /* matching */
 table.match{border-collapse:collapse;width:100%;font-size:18px;background:#fff}
 table.match td{padding:8px 10px;border-bottom:1px solid #eadfc4;vertical-align:middle}
@@ -175,8 +178,9 @@ document.addEventListener('click',function(e){
   var raw=sw.querySelector('.sbox').value;
   var miss=need.filter(function(g){
     if(g.sent){return (raw.split(/[.!?]+/).filter(function(x){return x.trim().split(/\s+/).length>=3}).length)<g.sent}
+    if(g.ord){var at=function(xs){var b=1e9;xs.forEach(function(x){var i=sv.indexOf(' '+nrm2(x)+' ');if(i>=0&&i<b)b=i});return b};var p=g.ord.map(at);for(var q=1;q<p.length;q++){if(p[q-1]>p[q]&&p[q-1]<1e9&&p[q]<1e9)return true}return false}
     var hits=(g.a||[]).filter(function(x){if(x.charAt(0)==='^'){var t=nrm2(x.slice(1));return (sv.trim()+' ').indexOf(t+' ')===0}return sv.indexOf(' '+nrm2(x)+' ')>=0}).length;
-    return g.min?hits<g.min:hits===0}).map(function(g){return g.l});
+    return g.min?hits<g.min:hits===0}).map(function(g){return g.l}).filter(function(x,i,z){return z.indexOf(x)===i});
   var mdl=sw.querySelector('.smodel');
   if(!miss.length){sf.className='sfb ok';sf.textContent=mdl?'Rēctē! Correct. Compare your answer with the model below.':'Rēctē! Well done.';if(mdl)mdl.classList.add('show')}
   else{sf.className='sfb no';sf.textContent='Not yet. Check: '+miss.join(', ')+'.'+(+sw.dataset.tries>=2?' The model answer is below; compare it with yours.':' Try again.');
